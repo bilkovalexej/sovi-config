@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "update": {
     "versionCode": 129,
     "versionName": "0.6.57",
@@ -46,13 +46,20 @@
     ]
   },
   "resultAds": {
-    "countResults": true,
-    "countSprintResults": true,
-    "additionResults": true,
-    "additionSprintResults": true,
-    "subtractionResults": true,
-    "subtractionSprintResults": true,
-    "warmupResults": true,
-    "warmupSprintResults": true
+    "countResults": false,
+    "countSprintResults": false,
+    "additionResults": false,
+    "additionSprintResults": false,
+    "subtractionResults": false,
+    "subtractionSprintResults": false,
+    "warmupResults": false,
+    "warmupSprintResults": false
+  },
+  "ads": {
+    "setup": false,
+    "results": false,
+    "history": false,
+    "parent": false,
+    "sprintResults": false
   }
 }
