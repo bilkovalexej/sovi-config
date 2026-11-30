@@ -1,16 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "update": {
-    "versionCode": 127,
-    "versionName": "0.6.55",
+    "versionCode": 129,
+    "versionName": "0.6.57",
     "changes": [
-      "Теперь звук можно включать и выключать одним переключателем прямо во время игры или в настройках.",
-      "Отдельные настройки звука сохранились.",
-      "Добавили звуки в разминку для родителей."
+      "Теперь перед началом занятия можно выбрать 5 или 10 заданий."
     ],
     "storeUrl": "https://www.rustore.ru/catalog/app/ru.scitayka.app",
     "releases": [
+      {
+        "versionCode": 129,
+        "versionName": "0.6.57",
+        "changes": [
+          "Теперь перед началом занятия можно выбрать 5 или 10 заданий."
+        ]
+      },
       {
         "versionCode": 127,
         "versionName": "0.6.55",
