@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
+  "revision": 10,
   "update": {
     "versionCode": 132,
     "versionName": "0.6.60",
@@ -67,10 +67,7 @@
     "warmupSprintResults": true
   },
   "ads": {
-    "setup": true,
     "results": true,
-    "history": true,
-    "parent": true,
     "sprintResults": true
   }
 }
